@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T13:16:56.933110+00:00",
+  "checked_at": "2026-11-28T21:05:02.189634+00:00",
   "candidate_sheet": {
     "available": true,
     "http_status": 200,
@@ -22,7 +22,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.313758+00:00"
+      "checked_at": "2026-11-28T21:05:00.552037+00:00"
     },
     {
       "name": "Discovery Channel HD",
@@ -49,7 +49,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.313790+00:00"
+      "checked_at": "2026-11-28T21:05:00.552072+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -65,7 +65,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.346636+00:00"
+      "checked_at": "2026-11-28T21:05:00.583111+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -92,7 +92,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.346678+00:00"
+      "checked_at": "2026-11-28T21:05:00.583139+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -108,7 +108,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.377611+00:00"
+      "checked_at": "2026-11-28T21:05:00.612670+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -135,7 +135,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.377630+00:00"
+      "checked_at": "2026-11-28T21:05:00.612689+00:00"
     },
     {
       "name": "В мире животных HD",
@@ -152,7 +152,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.408539+00:00"
+      "checked_at": "2026-11-28T21:05:00.640900+00:00"
     },
     {
       "name": "В мире животных HD",
@@ -179,7 +179,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.408566+00:00"
+      "checked_at": "2026-11-28T21:05:00.640919+00:00"
     },
     {
       "name": "viju History HD",
@@ -195,7 +195,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.514834+00:00"
+      "checked_at": "2026-11-28T21:05:00.741830+00:00"
     },
     {
       "name": "viju History HD",
@@ -212,7 +212,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.514870+00:00"
+      "checked_at": "2026-11-28T21:05:00.741865+00:00"
     },
     {
       "name": "viju History HD",
@@ -229,7 +229,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.514889+00:00"
+      "checked_at": "2026-11-28T21:05:00.741879+00:00"
     },
     {
       "name": "viju Nature HD",
@@ -256,7 +256,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.547454+00:00"
+      "checked_at": "2026-11-28T21:05:00.774651+00:00"
     },
     {
       "name": "viju Explore",
@@ -272,7 +272,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.579747+00:00"
+      "checked_at": "2026-11-28T21:05:00.805010+00:00"
     },
     {
       "name": "viju Explore",
@@ -289,7 +289,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.579766+00:00"
+      "checked_at": "2026-11-28T21:05:00.805029+00:00"
     },
     {
       "name": "Живая Природа",
@@ -306,7 +306,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.726905+00:00"
+      "checked_at": "2026-11-28T21:05:00.935050+00:00"
     },
     {
       "name": "Живая Природа",
@@ -323,7 +323,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.726948+00:00"
+      "checked_at": "2026-11-28T21:05:00.935080+00:00"
     },
     {
       "name": "365 дней ТВ",
@@ -350,7 +350,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.759795+00:00"
+      "checked_at": "2026-11-28T21:05:00.965272+00:00"
     },
     {
       "name": "English Club TV",
@@ -367,7 +367,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.792795+00:00"
+      "checked_at": "2026-11-28T21:05:00.995957+00:00"
     },
     {
       "name": "Discovery Channel",
@@ -394,7 +394,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.913426+00:00"
+      "checked_at": "2026-11-28T21:05:01.110562+00:00"
     },
     {
       "name": "National Geographic",
@@ -421,7 +421,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.938369+00:00"
+      "checked_at": "2026-11-28T21:05:01.137050+00:00"
     },
     {
       "name": "Animal Planet",
@@ -448,7 +448,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:55.988309+00:00"
+      "checked_at": "2026-11-28T21:05:01.190766+00:00"
     },
     {
       "name": "viju History",
@@ -464,7 +464,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.012851+00:00"
+      "checked_at": "2026-11-28T21:05:01.217353+00:00"
     },
     {
       "name": "viju History",
@@ -481,7 +481,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.012874+00:00"
+      "checked_at": "2026-11-28T21:05:01.217377+00:00"
     },
     {
       "name": "viju History",
@@ -498,7 +498,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.012886+00:00"
+      "checked_at": "2026-11-28T21:05:01.217386+00:00"
     },
     {
       "name": "Investigation Discovery",
@@ -515,7 +515,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.036974+00:00"
+      "checked_at": "2026-11-28T21:05:01.244131+00:00"
     },
     {
       "name": "Наука",
@@ -542,7 +542,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.060940+00:00"
+      "checked_at": "2026-11-28T21:05:01.271282+00:00"
     },
     {
       "name": "Моя Планета",
@@ -569,7 +569,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.085082+00:00"
+      "checked_at": "2026-11-28T21:05:01.297804+00:00"
     },
     {
       "name": "История",
@@ -596,7 +596,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.109302+00:00"
+      "checked_at": "2026-11-28T21:05:01.324334+00:00"
     },
     {
       "name": "Живая природа HD",
@@ -613,7 +613,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.133598+00:00"
+      "checked_at": "2026-11-28T21:05:01.351757+00:00"
     },
     {
       "name": "В мире животных",
@@ -640,7 +640,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.158390+00:00"
+      "checked_at": "2026-11-28T21:05:01.378167+00:00"
     },
     {
       "name": "viju Nature",
@@ -667,7 +667,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.183011+00:00"
+      "checked_at": "2026-11-28T21:05:01.404441+00:00"
     },
     {
       "name": "viju Explore",
@@ -683,7 +683,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.208240+00:00"
+      "checked_at": "2026-11-28T21:05:01.430531+00:00"
     },
     {
       "name": "viju Explore",
@@ -700,7 +700,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.208258+00:00"
+      "checked_at": "2026-11-28T21:05:01.430550+00:00"
     },
     {
       "name": "365 дней TV",
@@ -727,7 +727,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.233273+00:00"
+      "checked_at": "2026-11-28T21:05:01.456493+00:00"
     },
     {
       "name": "RTG TV HD",
@@ -744,7 +744,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.258786+00:00"
+      "checked_at": "2026-11-28T21:05:01.482698+00:00"
     },
     {
       "name": "Travel+Adventure",
@@ -760,7 +760,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.283637+00:00"
+      "checked_at": "2026-11-28T21:05:01.508831+00:00"
     },
     {
       "name": "Travel+Adventure",
@@ -776,7 +776,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.283654+00:00"
+      "checked_at": "2026-11-28T21:05:01.508848+00:00"
     },
     {
       "name": "Просвещение",
@@ -793,7 +793,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.332785+00:00"
+      "checked_at": "2026-11-28T21:05:01.559831+00:00"
     },
     {
       "name": "Большая Азия",
@@ -810,7 +810,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.357242+00:00"
+      "checked_at": "2026-11-28T21:05:01.585794+00:00"
     },
     {
       "name": "Зоопарк",
@@ -837,7 +837,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.381716+00:00"
+      "checked_at": "2026-11-28T21:05:01.611361+00:00"
     },
     {
       "name": "BBC News",
@@ -854,7 +854,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.406412+00:00"
+      "checked_at": "2026-11-28T21:05:01.637196+00:00"
     },
     {
       "name": "CNN International",
@@ -871,7 +871,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.454010+00:00"
+      "checked_at": "2026-11-28T21:05:01.680096+00:00"
     },
     {
       "name": "Al Jazeera English",
@@ -888,7 +888,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.480300+00:00"
+      "checked_at": "2026-11-28T21:05:01.707047+00:00"
     },
     {
       "name": "France 24 English",
@@ -905,7 +905,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.508188+00:00"
+      "checked_at": "2026-11-28T21:05:01.734001+00:00"
     },
     {
       "name": "DW English",
@@ -922,7 +922,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.542885+00:00"
+      "checked_at": "2026-11-28T21:05:01.761113+00:00"
     },
     {
       "name": "Euronews English",
@@ -939,7 +939,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.568798+00:00"
+      "checked_at": "2026-11-28T21:05:01.787485+00:00"
     },
     {
       "name": "Bloomberg TV",
@@ -956,7 +956,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.594892+00:00"
+      "checked_at": "2026-11-28T21:05:01.813234+00:00"
     },
     {
       "name": "CBS News 24/7",
@@ -973,7 +973,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.620563+00:00"
+      "checked_at": "2026-11-28T21:05:01.839264+00:00"
     },
     {
       "name": "NBC News NOW",
@@ -990,7 +990,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.645705+00:00"
+      "checked_at": "2026-11-28T21:05:01.865795+00:00"
     },
     {
       "name": "ABC News Australia",
@@ -1007,7 +1007,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.670720+00:00"
+      "checked_at": "2026-11-28T21:05:01.892469+00:00"
     },
     {
       "name": "CGTN",
@@ -1024,7 +1024,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.695005+00:00"
+      "checked_at": "2026-11-28T21:05:01.917979+00:00"
     },
     {
       "name": "NHK World-Japan",
@@ -1041,7 +1041,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.719547+00:00"
+      "checked_at": "2026-11-28T21:05:01.942864+00:00"
     },
     {
       "name": "О!",
@@ -1058,7 +1058,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.743449+00:00"
+      "checked_at": "2026-11-28T21:05:01.970573+00:00"
     },
     {
       "name": "О!",
@@ -1075,7 +1075,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.743468+00:00"
+      "checked_at": "2026-11-28T21:05:01.970604+00:00"
     },
     {
       "name": "Мульт",
@@ -1102,7 +1102,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.767506+00:00"
+      "checked_at": "2026-11-28T21:05:01.998790+00:00"
     },
     {
       "name": "TiJi",
@@ -1129,7 +1129,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.791329+00:00"
+      "checked_at": "2026-11-28T21:05:02.026987+00:00"
     },
     {
       "name": "Nick Jr.",
@@ -1156,7 +1156,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.814202+00:00"
+      "checked_at": "2026-11-28T21:05:02.055526+00:00"
     },
     {
       "name": "Карусель",
@@ -1173,7 +1173,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.836847+00:00"
+      "checked_at": "2026-11-28T21:05:02.082983+00:00"
     },
     {
       "name": "PBS Kids",
@@ -1190,7 +1190,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.858951+00:00"
+      "checked_at": "2026-11-28T21:05:02.109405+00:00"
     },
     {
       "name": "CBeebies",
@@ -1207,7 +1207,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.881800+00:00"
+      "checked_at": "2026-11-28T21:05:02.135153+00:00"
     },
     {
       "name": "CBeebies",
@@ -1223,7 +1223,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.881825+00:00"
+      "checked_at": "2026-11-28T21:05:02.135185+00:00"
     },
     {
       "name": "CBeebies",
@@ -1240,7 +1240,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.881842+00:00"
+      "checked_at": "2026-11-28T21:05:02.135198+00:00"
     },
     {
       "name": "ABC Kids",
@@ -1257,7 +1257,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.905197+00:00"
+      "checked_at": "2026-11-28T21:05:02.160855+00:00"
     },
     {
       "name": "TVOKids",
@@ -1274,7 +1274,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-11-28T13:16:56.929397+00:00"
+      "checked_at": "2026-11-28T21:05:02.185943+00:00"
     }
   ]
 }
