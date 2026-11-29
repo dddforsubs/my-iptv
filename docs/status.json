@@ -31,7 +31,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 2,
-      "checked_at": "2026-11-28T21:05:00.552078+00:00"
+      "checked_at": "2026-11-29T02:19:10.917025+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -63,7 +63,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 2,
-      "checked_at": "2026-11-28T21:05:00.583145+00:00"
+      "checked_at": "2026-11-29T02:19:10.951432+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -95,7 +95,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 2,
-      "checked_at": "2026-11-28T21:05:00.612694+00:00"
+      "checked_at": "2026-11-29T02:19:10.985956+00:00"
     },
     {
       "name": "В мире животных HD",
@@ -127,39 +127,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 2,
-      "checked_at": "2026-11-28T21:05:00.640923+00:00"
-    },
-    {
-      "name": "viju Nature HD",
-      "tvg_id": "vijuNature.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "1080p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:00.774664+00:00"
+      "checked_at": "2026-11-29T02:19:11.020568+00:00"
     },
     {
       "name": "365 дней ТВ",
@@ -191,7 +159,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:00.965283+00:00"
+      "checked_at": "2026-11-29T02:19:11.391031+00:00"
     },
     {
       "name": "English Club TV",
@@ -213,7 +181,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:00.995971+00:00"
+      "checked_at": "2026-11-29T02:19:11.424223+00:00"
     },
     {
       "name": "Discovery Channel",
@@ -245,7 +213,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.110579+00:00"
+      "checked_at": "2026-11-29T02:19:11.555905+00:00"
     },
     {
       "name": "National Geographic",
@@ -277,7 +245,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.137061+00:00"
+      "checked_at": "2026-11-29T02:19:11.583206+00:00"
     },
     {
       "name": "Animal Planet",
@@ -309,7 +277,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.190779+00:00"
+      "checked_at": "2026-11-29T02:19:11.635794+00:00"
     },
     {
       "name": "Наука",
@@ -341,7 +309,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.271292+00:00"
+      "checked_at": "2026-11-29T02:19:11.715389+00:00"
     },
     {
       "name": "Моя Планета",
@@ -373,7 +341,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.297811+00:00"
+      "checked_at": "2026-11-29T02:19:11.742548+00:00"
     },
     {
       "name": "История",
@@ -405,7 +373,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.324343+00:00"
+      "checked_at": "2026-11-29T02:19:11.769295+00:00"
     },
     {
       "name": "В мире животных",
@@ -437,39 +405,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.378178+00:00"
-    },
-    {
-      "name": "viju Nature",
-      "tvg_id": "vijuNature.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "1080p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.404451+00:00"
+      "checked_at": "2026-11-29T02:19:11.823048+00:00"
     },
     {
       "name": "365 дней TV",
@@ -501,7 +437,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.456505+00:00"
+      "checked_at": "2026-11-29T02:19:11.905595+00:00"
     },
     {
       "name": "RTG TV HD",
@@ -523,7 +459,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.482711+00:00"
+      "checked_at": "2026-11-29T02:19:11.933269+00:00"
     },
     {
       "name": "Просвещение",
@@ -545,7 +481,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.559844+00:00"
+      "checked_at": "2026-11-29T02:19:12.013222+00:00"
     },
     {
       "name": "Большая Азия",
@@ -567,7 +503,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.585805+00:00"
+      "checked_at": "2026-11-29T02:19:12.039889+00:00"
     },
     {
       "name": "Зоопарк",
@@ -599,7 +535,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.611369+00:00"
+      "checked_at": "2026-11-29T02:19:12.066863+00:00"
     },
     {
       "name": "BBC News",
@@ -621,7 +557,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.637210+00:00"
+      "checked_at": "2026-11-29T02:19:12.094598+00:00"
     },
     {
       "name": "CNN International",
@@ -643,7 +579,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.680110+00:00"
+      "checked_at": "2026-11-29T02:19:12.143615+00:00"
     },
     {
       "name": "Al Jazeera English",
@@ -665,7 +601,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.707061+00:00"
+      "checked_at": "2026-11-29T02:19:12.170793+00:00"
     },
     {
       "name": "France 24 English",
@@ -687,7 +623,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.734016+00:00"
+      "checked_at": "2026-11-29T02:19:12.197260+00:00"
     },
     {
       "name": "DW English",
@@ -709,7 +645,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.761129+00:00"
+      "checked_at": "2026-11-29T02:19:12.223210+00:00"
     },
     {
       "name": "Euronews English",
@@ -731,7 +667,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.787494+00:00"
+      "checked_at": "2026-11-29T02:19:12.249176+00:00"
     },
     {
       "name": "Bloomberg TV",
@@ -753,7 +689,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.813244+00:00"
+      "checked_at": "2026-11-29T02:19:12.275837+00:00"
     },
     {
       "name": "CBS News 24/7",
@@ -775,7 +711,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.839274+00:00"
+      "checked_at": "2026-11-29T02:19:12.301936+00:00"
     },
     {
       "name": "NBC News NOW",
@@ -797,7 +733,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.865812+00:00"
+      "checked_at": "2026-11-29T02:19:12.327702+00:00"
     },
     {
       "name": "ABC News Australia",
@@ -819,7 +755,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.892480+00:00"
+      "checked_at": "2026-11-29T02:19:12.353300+00:00"
     },
     {
       "name": "CGTN",
@@ -841,7 +777,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.917990+00:00"
+      "checked_at": "2026-11-29T02:19:12.379626+00:00"
     },
     {
       "name": "NHK World-Japan",
@@ -863,7 +799,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.942878+00:00"
+      "checked_at": "2026-11-29T02:19:12.405400+00:00"
     },
     {
       "name": "Мульт",
@@ -895,7 +831,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:01.998808+00:00"
+      "checked_at": "2026-11-29T02:19:12.456786+00:00"
     },
     {
       "name": "TiJi",
@@ -927,39 +863,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.027004+00:00"
-    },
-    {
-      "name": "Nick Jr.",
-      "tvg_id": "NickJr.ru@SD",
-      "priority": "C",
-      "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "576p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.055545+00:00"
+      "checked_at": "2026-11-29T02:19:12.483933+00:00"
     },
     {
       "name": "Карусель",
@@ -981,7 +885,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.082996+00:00"
+      "checked_at": "2026-11-29T02:19:12.535961+00:00"
     },
     {
       "name": "PBS Kids",
@@ -1003,7 +907,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.109421+00:00"
+      "checked_at": "2026-11-29T02:19:12.561053+00:00"
     },
     {
       "name": "ABC Kids",
@@ -1025,7 +929,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.160867+00:00"
+      "checked_at": "2026-11-29T02:19:12.606337+00:00"
     },
     {
       "name": "TVOKids",
@@ -1047,7 +951,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-28T21:05:02.185951+00:00"
+      "checked_at": "2026-11-29T02:19:12.626433+00:00"
     }
   ],
   "missing": [
@@ -1070,6 +974,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "viju Nature HD",
+      "tvg_id": "vijuNature.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
       "priority": "A",
@@ -1136,6 +1046,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "viju Nature",
+      "tvg_id": "vijuNature.ru@SD",
+      "priority": "B",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
       "priority": "B",
@@ -1160,6 +1076,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "Nick Jr.",
+      "tvg_id": "NickJr.ru@SD",
+      "priority": "C",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "CBeebies",
       "tvg_id": "BBCFourCBeebies.uk@HD",
       "priority": "C",
@@ -1167,13 +1089,35 @@
     }
   ],
   "target_count": 58,
-  "found_count": 39,
-  "playlist_entry_count": 34,
+  "found_count": 36,
+  "playlist_entry_count": 32,
   "ai_candidates_loaded": 12,
   "ai_candidates_checked": 2,
   "automatic_replacements": 0,
-  "quarantined_urls": [],
-  "updated_at": "2026-11-28T21:05:02.189621+00:00",
+  "quarantined_urls": [
+    {
+      "name": "viju Nature HD",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-29T02:19:11.177954+00:00"
+    },
+    {
+      "name": "viju Nature",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-29T02:19:11.850470+00:00"
+    },
+    {
+      "name": "Nick Jr.",
+      "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-29T02:19:12.510182+00:00"
+    }
+  ],
+  "updated_at": "2026-11-29T02:19:12.629840+00:00",
   "state": "partial",
   "candidate_sheet": {
     "available": true,
@@ -1182,8 +1126,8 @@
   },
   "access_check": {
     "environment": "GitHub Actions runner",
-    "checked_at": "2026-11-28T21:05:02.189634+00:00",
-    "failed_count": 19
+    "checked_at": "2026-11-29T02:19:12.629854+00:00",
+    "failed_count": 22
   },
   "access_failures": [
     {
@@ -1205,6 +1149,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "viju Nature HD",
+      "tvg_id": "vijuNature.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
       "stage": "candidate matching",
@@ -1271,6 +1221,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "viju Nature",
+      "tvg_id": "vijuNature.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
       "stage": "candidate matching",
@@ -1295,11 +1251,17 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "Nick Jr.",
+      "tvg_id": "NickJr.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "CBeebies",
       "tvg_id": "BBCFourCBeebies.uk@HD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     }
   ],
-  "verified_count": 39
+  "verified_count": 36
 }

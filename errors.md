@@ -202,3 +202,9 @@
 - **viju History** (`vijuHistory.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
 - **RTG TV HD** (`RTGTV.ru@HD`) — этап `candidate matching`: no exact eligible candidate.
 - **О!** (`O.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+
+## Новые отказы 2026-11-29T02:19:12.629854+00:00 — GitHub Actions runner
+
+- **viju Nature HD** (`vijuNature.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+- **viju Nature** (`vijuNature.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+- **Nick Jr.** (`NickJr.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
