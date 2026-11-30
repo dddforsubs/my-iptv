@@ -2,171 +2,11 @@
   "source": "iptv-org + ai_google_sheets",
   "found": [
     {
-      "name": "Discovery Channel HD",
-      "tvg_id": "DiscoveryChannel.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1039/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 2,
-      "checked_at": "2026-11-30T02:02:43.062282+00:00"
-    },
-    {
       "name": "National Geographic HD",
       "tvg_id": "NationalGeographic.ru@SD",
       "priority": "A",
-      "url": "https://stream8.cinerama.uz/1041/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 2,
-      "checked_at": "2026-11-30T02:02:43.090719+00:00"
-    },
-    {
-      "name": "Nat Geo Wild",
-      "tvg_id": "NationalGeographicWild.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1042/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 2,
-      "checked_at": "2026-11-30T02:02:43.115018+00:00"
-    },
-    {
-      "name": "В мире животных HD",
-      "tvg_id": "Vmirezhivotnykh.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1404/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 2,
-      "checked_at": "2026-11-30T02:02:43.138387+00:00"
-    },
-    {
-      "name": "viju Nature HD",
-      "tvg_id": "vijuNature.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "1080p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.246294+00:00"
-    },
-    {
-      "name": "365 дней ТВ",
-      "tvg_id": "365daysTV.ru@SD",
-      "priority": "A",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "source": "previous",
+      "url": "http://s7.merlive.am/NationalGeographic/index.m3u8",
+      "source": "iptv-org",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -175,23 +15,13 @@
         "state": "accessible",
         "stage": "complete",
         "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
+        "reason": "HLS playlist, 2 segment(s)"
       },
       "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.395392+00:00"
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 3,
+      "checked_at": "2026-11-30T11:55:01.024569+00:00"
     },
     {
       "name": "English Club TV",
@@ -213,270 +43,14 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.418683+00:00"
-    },
-    {
-      "name": "Discovery Channel",
-      "tvg_id": "DiscoveryChannel.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1039/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.513277+00:00"
+      "checked_at": "2026-11-30T11:55:01.548574+00:00"
     },
     {
       "name": "National Geographic",
       "tvg_id": "NationalGeographic.ru@SD",
       "priority": "B",
-      "url": "https://stream8.cinerama.uz/1041/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.530596+00:00"
-    },
-    {
-      "name": "Animal Planet",
-      "tvg_id": "AnimalPlanet.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1043/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.565385+00:00"
-    },
-    {
-      "name": "Наука",
-      "tvg_id": "Nauka.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1248/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.618053+00:00"
-    },
-    {
-      "name": "Моя Планета",
-      "tvg_id": "MoyaPlaneta.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1247/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.634973+00:00"
-    },
-    {
-      "name": "История",
-      "tvg_id": "Istoriya.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1266/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.652585+00:00"
-    },
-    {
-      "name": "В мире животных",
-      "tvg_id": "Vmirezhivotnykh.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1404/index.m3u8",
-      "source": "previous",
-      "repository": "ngrch/iptv",
-      "quality": null,
-      "quality_state": "unknown",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_inferred",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.688477+00:00"
-    },
-    {
-      "name": "viju Nature",
-      "tvg_id": "vijuNature.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "1080p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.704699+00:00"
-    },
-    {
-      "name": "365 дней TV",
-      "tvg_id": "365daysTV.ru@SD",
-      "priority": "B",
-      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
-      "source": "previous",
+      "url": "http://s7.merlive.am/NationalGeographic/index.m3u8",
+      "source": "iptv-org",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -485,23 +59,79 @@
         "state": "accessible",
         "stage": "complete",
         "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
+        "reason": "HLS playlist, 2 segment(s)"
       },
       "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.739755+00:00"
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 3,
+      "checked_at": "2026-11-30T11:55:01.722334+00:00"
+    },
+    {
+      "name": "Animal Planet",
+      "tvg_id": "AnimalPlanet.ru@SD",
+      "priority": "B",
+      "url": "http://s7.merlive.am/animalplanet/index.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "quality": "576p",
+      "quality_state": "reported",
+      "matched": true,
+      "access_check": {
+        "state": "accessible",
+        "stage": "complete",
+        "http_status": 200,
+        "reason": "HLS playlist, 2 segment(s)"
+      },
+      "language_state": "language_verified",
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 3,
+      "checked_at": "2026-11-30T11:55:01.785946+00:00"
+    },
+    {
+      "name": "Наука",
+      "tvg_id": "Nauka.ru@SD",
+      "priority": "B",
+      "url": "https://vod.tuva.ru/nauka2/index.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "quality": "576p",
+      "quality_state": "reported",
+      "matched": true,
+      "access_check": {
+        "state": "accessible",
+        "stage": "complete",
+        "http_status": 200,
+        "reason": "HLS playlist, 2 segment(s)"
+      },
+      "language_state": "language_verified",
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 3,
+      "checked_at": "2026-11-30T11:55:01.881533+00:00"
+    },
+    {
+      "name": "История",
+      "tvg_id": "Istoriya.ru@SD",
+      "priority": "B",
+      "url": "http://s7.merlive.am/History2/index.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "quality": "576p",
+      "quality_state": "reported",
+      "matched": true,
+      "access_check": {
+        "state": "accessible",
+        "stage": "complete",
+        "http_status": 200,
+        "reason": "HLS playlist, 2 segment(s)"
+      },
+      "language_state": "language_verified",
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 2,
+      "checked_at": "2026-11-30T11:55:01.946448+00:00"
     },
     {
       "name": "RTG TV HD",
@@ -523,7 +153,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.757800+00:00"
+      "checked_at": "2026-11-30T11:55:02.138831+00:00"
     },
     {
       "name": "Просвещение",
@@ -545,7 +175,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.808949+00:00"
+      "checked_at": "2026-11-30T11:55:02.234951+00:00"
     },
     {
       "name": "Большая Азия",
@@ -567,39 +197,29 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.825858+00:00"
+      "checked_at": "2026-11-30T11:55:02.267300+00:00"
     },
     {
       "name": "Зоопарк",
       "tvg_id": "Zoopark.ru@SD",
       "priority": "B",
-      "url": "https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8",
-      "source": "previous",
+      "url": "http://s7.merlive.am/zoopark/index.m3u8",
+      "source": "iptv-org",
       "repository": "iptv-org/iptv",
-      "quality": "576i",
+      "quality": "576p",
       "quality_state": "reported",
       "matched": true,
       "access_check": {
         "state": "accessible",
         "stage": "complete",
         "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
+        "reason": "HLS playlist, 2 segment(s)"
       },
       "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.844224+00:00"
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 2,
+      "checked_at": "2026-11-30T11:55:02.299852+00:00"
     },
     {
       "name": "BBC News",
@@ -621,7 +241,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.861530+00:00"
+      "checked_at": "2026-11-30T11:55:02.331904+00:00"
     },
     {
       "name": "CNN International",
@@ -643,7 +263,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.895887+00:00"
+      "checked_at": "2026-11-30T11:55:02.385177+00:00"
     },
     {
       "name": "Al Jazeera English",
@@ -665,7 +285,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.914577+00:00"
+      "checked_at": "2026-11-30T11:55:02.417695+00:00"
     },
     {
       "name": "France 24 English",
@@ -687,7 +307,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.933156+00:00"
+      "checked_at": "2026-11-30T11:55:02.450229+00:00"
     },
     {
       "name": "DW English",
@@ -709,7 +329,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.950364+00:00"
+      "checked_at": "2026-11-30T11:55:02.483179+00:00"
     },
     {
       "name": "Euronews English",
@@ -731,7 +351,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.967201+00:00"
+      "checked_at": "2026-11-30T11:55:02.515424+00:00"
     },
     {
       "name": "Bloomberg TV",
@@ -753,7 +373,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:43.984772+00:00"
+      "checked_at": "2026-11-30T11:55:02.547446+00:00"
     },
     {
       "name": "CBS News 24/7",
@@ -775,7 +395,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.001941+00:00"
+      "checked_at": "2026-11-30T11:55:02.579576+00:00"
     },
     {
       "name": "NBC News NOW",
@@ -797,7 +417,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.020266+00:00"
+      "checked_at": "2026-11-30T11:55:02.612043+00:00"
     },
     {
       "name": "ABC News Australia",
@@ -819,7 +439,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.037231+00:00"
+      "checked_at": "2026-11-30T11:55:02.643940+00:00"
     },
     {
       "name": "CGTN",
@@ -841,7 +461,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.054352+00:00"
+      "checked_at": "2026-11-30T11:55:02.675789+00:00"
     },
     {
       "name": "NHK World-Japan",
@@ -863,46 +483,14 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.071736+00:00"
-    },
-    {
-      "name": "Мульт",
-      "tvg_id": "Mult.ru@SD",
-      "priority": "C",
-      "url": "https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "576p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.107609+00:00"
+      "checked_at": "2026-11-30T11:55:02.708524+00:00"
     },
     {
       "name": "TiJi",
       "tvg_id": "TiJi.ru@SD",
       "priority": "C",
-      "url": "https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8",
-      "source": "previous",
+      "url": "http://s7.merlive.am/TiJi/index.m3u8",
+      "source": "iptv-org",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -911,55 +499,13 @@
         "state": "accessible",
         "stage": "complete",
         "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
+        "reason": "HLS playlist, 2 segment(s)"
       },
       "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.123925+00:00"
-    },
-    {
-      "name": "Nick Jr.",
-      "tvg_id": "NickJr.ru@SD",
-      "priority": "C",
-      "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
-      "source": "previous",
-      "repository": "iptv-org/iptv",
-      "quality": "576p",
-      "quality_state": "reported",
-      "matched": true,
-      "access_check": {
-        "state": "accessible",
-        "stage": "complete",
-        "http_status": 200,
-        "reason": "HLS playlist, 2 segment(s)",
-        "content_check": [
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          },
-          {
-            "state": "content_checked",
-            "reason": "no known CINERAMA marker"
-          }
-        ]
-      },
-      "language_state": "language_verified",
-      "previous_url_replaced": false,
-      "replacement_reason": null,
-      "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.141285+00:00"
+      "previous_url_replaced": true,
+      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "candidates_checked": 3,
+      "checked_at": "2026-11-30T11:55:02.805633+00:00"
     },
     {
       "name": "Карусель",
@@ -981,7 +527,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.158630+00:00"
+      "checked_at": "2026-11-30T11:55:02.870898+00:00"
     },
     {
       "name": "PBS Kids",
@@ -1003,7 +549,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.176840+00:00"
+      "checked_at": "2026-11-30T11:55:02.902834+00:00"
     },
     {
       "name": "ABC Kids",
@@ -1025,7 +571,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.211208+00:00"
+      "checked_at": "2026-11-30T11:55:02.966580+00:00"
     },
     {
       "name": "TVOKids",
@@ -1047,10 +593,28 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-11-30T02:02:44.229197+00:00"
+      "checked_at": "2026-11-30T11:55:02.998464+00:00"
     }
   ],
   "missing": [
+    {
+      "name": "Discovery Channel HD",
+      "tvg_id": "DiscoveryChannel.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Nat Geo Wild",
+      "tvg_id": "NationalGeographicWild.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "В мире животных HD",
+      "tvg_id": "Vmirezhivotnykh.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
     {
       "name": "History HD",
       "tvg_id": "History.us@East",
@@ -1066,6 +630,12 @@
     {
       "name": "viju History HD",
       "tvg_id": "vijuHistory.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "viju Nature HD",
+      "tvg_id": "vijuNature.ru@SD",
       "priority": "A",
       "reason": "no exact eligible candidate"
     },
@@ -1100,6 +670,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "365 дней ТВ",
+      "tvg_id": "365daysTV.ru@SD",
+      "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "MiniMax Мегамир HD",
       "tvg_id": null,
       "priority": "A",
@@ -1109,6 +685,12 @@
       "name": "MiniMax Микромир",
       "tvg_id": null,
       "priority": "A",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Discovery Channel",
+      "tvg_id": "DiscoveryChannel.ru@SD",
+      "priority": "B",
       "reason": "no exact eligible candidate"
     },
     {
@@ -1130,14 +712,38 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "Моя Планета",
+      "tvg_id": "MoyaPlaneta.ru@SD",
+      "priority": "B",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "Живая природа HD",
       "tvg_id": "Zhivayapriroda.ru@HD",
       "priority": "B",
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "В мире животных",
+      "tvg_id": "Vmirezhivotnykh.ru@SD",
+      "priority": "B",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "viju Nature",
+      "tvg_id": "vijuNature.ru@SD",
+      "priority": "B",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
+      "priority": "B",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "365 дней TV",
+      "tvg_id": "365daysTV.ru@SD",
       "priority": "B",
       "reason": "no exact eligible candidate"
     },
@@ -1156,6 +762,18 @@
     {
       "name": "О!",
       "tvg_id": "O.ru@SD",
+      "priority": "C",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Мульт",
+      "tvg_id": "Mult.ru@SD",
+      "priority": "C",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Nick Jr.",
+      "tvg_id": "NickJr.ru@SD",
       "priority": "C",
       "reason": "no exact eligible candidate"
     },
@@ -1167,13 +785,147 @@
     }
   ],
   "target_count": 58,
-  "found_count": 39,
-  "playlist_entry_count": 34,
+  "found_count": 27,
+  "playlist_entry_count": 26,
   "ai_candidates_loaded": 12,
-  "ai_candidates_checked": 2,
-  "automatic_replacements": 0,
-  "quarantined_urls": [],
-  "updated_at": "2026-11-30T02:02:44.232336+00:00",
+  "ai_candidates_checked": 3,
+  "automatic_replacements": 7,
+  "quarantined_urls": [
+    {
+      "name": "Discovery Channel HD",
+      "url": "https://stream8.cinerama.uz/1039/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:00.987629+00:00"
+    },
+    {
+      "name": "National Geographic HD",
+      "url": "https://stream8.cinerama.uz/1041/index.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:01.024541+00:00"
+    },
+    {
+      "name": "Nat Geo Wild",
+      "url": "https://stream8.cinerama.uz/1042/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.061987+00:00"
+    },
+    {
+      "name": "В мире животных HD",
+      "url": "https://stream8.cinerama.uz/1404/index.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:01.101397+00:00"
+    },
+    {
+      "name": "viju Nature HD",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.269370+00:00"
+    },
+    {
+      "name": "365 дней ТВ",
+      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:01.509922+00:00"
+    },
+    {
+      "name": "Discovery Channel",
+      "url": "https://stream8.cinerama.uz/1039/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.690973+00:00"
+    },
+    {
+      "name": "National Geographic",
+      "url": "https://stream8.cinerama.uz/1041/index.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:01.722294+00:00"
+    },
+    {
+      "name": "Animal Planet",
+      "url": "https://stream8.cinerama.uz/1043/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.785891+00:00"
+    },
+    {
+      "name": "Наука",
+      "url": "https://stream8.cinerama.uz/1248/index.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:01.881482+00:00"
+    },
+    {
+      "name": "Моя Планета",
+      "url": "https://stream8.cinerama.uz/1247/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.913745+00:00"
+    },
+    {
+      "name": "История",
+      "url": "https://stream8.cinerama.uz/1266/index.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:01.946413+00:00"
+    },
+    {
+      "name": "В мире животных",
+      "url": "https://stream8.cinerama.uz/1404/index.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:02.010026+00:00"
+    },
+    {
+      "name": "viju Nature",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:02.041848+00:00"
+    },
+    {
+      "name": "365 дней TV",
+      "url": "https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:02.106517+00:00"
+    },
+    {
+      "name": "Зоопарк",
+      "url": "https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:02.299815+00:00"
+    },
+    {
+      "name": "Мульт",
+      "url": "https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:02.772465+00:00"
+    },
+    {
+      "name": "TiJi",
+      "url": "https://stream8.cinerama.uz/1441/tracks-v1a1/mono.m3u8",
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-11-30T11:55:02.805582+00:00"
+    },
+    {
+      "name": "Nick Jr.",
+      "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-11-30T11:55:02.837981+00:00"
+    }
+  ],
+  "updated_at": "2026-11-30T11:55:03.003112+00:00",
   "state": "partial",
   "candidate_sheet": {
     "available": true,
@@ -1182,10 +934,28 @@
   },
   "access_check": {
     "environment": "GitHub Actions runner",
-    "checked_at": "2026-11-30T02:02:44.232348+00:00",
-    "failed_count": 19
+    "checked_at": "2026-11-30T11:55:03.003140+00:00",
+    "failed_count": 31
   },
   "access_failures": [
+    {
+      "name": "Discovery Channel HD",
+      "tvg_id": "DiscoveryChannel.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Nat Geo Wild",
+      "tvg_id": "NationalGeographicWild.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "В мире животных HD",
+      "tvg_id": "Vmirezhivotnykh.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
     {
       "name": "History HD",
       "tvg_id": "History.us@East",
@@ -1201,6 +971,12 @@
     {
       "name": "viju History HD",
       "tvg_id": "vijuHistory.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "viju Nature HD",
+      "tvg_id": "vijuNature.ru@SD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     },
@@ -1235,6 +1011,12 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "365 дней ТВ",
+      "tvg_id": "365daysTV.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "MiniMax Мегамир HD",
       "tvg_id": null,
       "stage": "candidate matching",
@@ -1243,6 +1025,12 @@
     {
       "name": "MiniMax Микромир",
       "tvg_id": null,
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Discovery Channel",
+      "tvg_id": "DiscoveryChannel.ru@SD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     },
@@ -1265,14 +1053,38 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "Моя Планета",
+      "tvg_id": "MoyaPlaneta.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "Живая природа HD",
       "tvg_id": "Zhivayapriroda.ru@HD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "В мире животных",
+      "tvg_id": "Vmirezhivotnykh.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "viju Nature",
+      "tvg_id": "vijuNature.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "viju Explore",
       "tvg_id": "vijuExplore.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "365 дней TV",
+      "tvg_id": "365daysTV.ru@SD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     },
@@ -1295,11 +1107,23 @@
       "reason": "no exact eligible candidate"
     },
     {
+      "name": "Мульт",
+      "tvg_id": "Mult.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
+      "name": "Nick Jr.",
+      "tvg_id": "NickJr.ru@SD",
+      "stage": "candidate matching",
+      "reason": "no exact eligible candidate"
+    },
+    {
       "name": "CBeebies",
       "tvg_id": "BBCFourCBeebies.uk@HD",
       "stage": "candidate matching",
       "reason": "no exact eligible candidate"
     }
   ],
-  "verified_count": 39
+  "verified_count": 27
 }
