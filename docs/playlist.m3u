@@ -1,22 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="NationalGeographic.ru@SD" group-title="Избранное",National Geographic HD
-http://s7.merlive.am/NationalGeographic/index.m3u8
 #EXTINF:-1 tvg-id="EnglishClubTV.uk@SD" group-title="Избранное",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimalPlanet.ru@SD" group-title="Познавательные RU",Animal Planet
-http://s7.merlive.am/animalplanet/index.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru@SD" group-title="Познавательные RU",Наука
 https://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 tvg-id="Istoriya.ru@SD" group-title="Познавательные RU",История
-http://s7.merlive.am/History2/index.m3u8
-#EXTINF:-1 tvg-id="RTGTV.ru@HD" group-title="Познавательные RU",RTG TV HD
-http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="Prosveshchenie.ru@SD" group-title="Познавательные RU",Просвещение
 http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 tvg-id="BigAsia.ru@SD" group-title="Познавательные RU",Большая Азия
 http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Zoopark.ru@SD" group-title="Познавательные RU",Зоопарк
-http://s7.merlive.am/zoopark/index.m3u8
 #EXTINF:-1 tvg-id="BBCNews.uk@Europe" group-title="World News EN",BBC News
 https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.us@NorthAmerica" group-title="World News EN",CNN International
@@ -41,8 +31,6 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" group-title="World News EN",NHK World-Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-id="TiJi.ru@SD" group-title="Детские RU",TiJi
-http://s7.merlive.am/TiJi/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" group-title="Детские RU",Карусель
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 #EXTINF:-1 tvg-id="PBSKids.us@SD" group-title="Kids EN",PBS Kids

@@ -208,3 +208,9 @@
 - **viju Nature HD** (`vijuNature.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
 - **viju Nature** (`vijuNature.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
 - **Nick Jr.** (`NickJr.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+
+## Новые отказы 2026-12-01T02:38:55.434237+00:00 — GitHub Actions runner
+
+- **National Geographic HD** (`NationalGeographic.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+- **National Geographic** (`NationalGeographic.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+- **TiJi** (`TiJi.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
