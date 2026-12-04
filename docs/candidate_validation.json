@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T10:23:10.208137+00:00",
+  "checked_at": "2026-12-04T19:17:58.363817+00:00",
   "candidate_sheet": {
     "available": true,
     "http_status": 200,
@@ -22,7 +22,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.703355+00:00"
+      "checked_at": "2026-12-04T19:17:56.613267+00:00"
     },
     {
       "name": "Discovery Channel HD",
@@ -49,7 +49,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:08.703389+00:00"
+      "checked_at": "2026-12-04T19:17:56.613300+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -65,7 +65,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.731550+00:00"
+      "checked_at": "2026-12-04T19:17:56.647993+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -82,7 +82,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.731584+00:00"
+      "checked_at": "2026-12-04T19:17:56.648027+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -99,7 +99,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.731597+00:00"
+      "checked_at": "2026-12-04T19:17:56.648046+00:00"
     },
     {
       "name": "National Geographic HD",
@@ -109,24 +109,24 @@
       "source_file": "https://github.com/ngrch/iptv/blob/main/ru.m3u",
       "source_date": "2026-10-31",
       "result": {
-        "state": "content_unverified",
+        "state": "advertisement_detected",
         "stage": "content",
         "http_status": 200,
-        "reason": "could not verify content in two sampled frames",
+        "reason": "CINERAMA promotional slate detected in sampled frame",
         "content_check": [
           {
             "state": "unverified",
             "reason": "TimeoutExpired"
           },
           {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
           }
         ]
       },
       "quarantined": true,
-      "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:08.731608+00:00"
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:56.648059+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -142,7 +142,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.759582+00:00"
+      "checked_at": "2026-12-04T19:17:56.682367+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -169,7 +169,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:08.759602+00:00"
+      "checked_at": "2026-12-04T19:17:56.682390+00:00"
     },
     {
       "name": "Nat Geo Wild",
@@ -185,7 +185,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.759624+00:00"
+      "checked_at": "2026-12-04T19:17:56.682406+00:00"
     },
     {
       "name": "В мире животных HD",
@@ -202,7 +202,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.788035+00:00"
+      "checked_at": "2026-12-04T19:17:56.716951+00:00"
     },
     {
       "name": "В мире животных HD",
@@ -211,6 +211,67 @@
       "repository": "ngrch/iptv",
       "source_file": "https://github.com/ngrch/iptv/blob/main/ru.m3u",
       "source_date": "2026-10-31",
+      "result": {
+        "state": "advertisement_detected",
+        "stage": "content",
+        "http_status": 200,
+        "reason": "CINERAMA promotional slate detected in sampled frame",
+        "content_check": [
+          {
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
+          },
+          {
+            "state": "unverified",
+            "reason": "TimeoutExpired"
+          }
+        ]
+      },
+      "quarantined": true,
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:56.716988+00:00"
+    },
+    {
+      "name": "viju History HD",
+      "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "source_file": null,
+      "source_date": null,
+      "result": {
+        "state": "restricted_or_unavailable",
+        "stage": "playlist",
+        "reason": "Bad Request",
+        "http_status": 400
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "checked_at": "2026-12-04T19:17:56.831576+00:00"
+    },
+    {
+      "name": "viju History HD",
+      "url": "http://stream.mcquack.net/101/index.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "source_file": null,
+      "source_date": null,
+      "result": {
+        "state": "restricted_or_unavailable",
+        "stage": "playlist",
+        "reason": "Forbidden",
+        "http_status": 403
+      },
+      "quarantined": false,
+      "quarantine_reason": null,
+      "checked_at": "2026-12-04T19:17:56.831617+00:00"
+    },
+    {
+      "name": "viju Nature HD",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "source_file": null,
+      "source_date": null,
       "result": {
         "state": "content_unverified",
         "stage": "content",
@@ -229,68 +290,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:08.788057+00:00"
-    },
-    {
-      "name": "viju History HD",
-      "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
-      "source": "iptv-org",
-      "repository": "iptv-org/iptv",
-      "source_file": null,
-      "source_date": null,
-      "result": {
-        "state": "restricted_or_unavailable",
-        "stage": "playlist",
-        "reason": "Bad Request",
-        "http_status": 400
-      },
-      "quarantined": false,
-      "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.885662+00:00"
-    },
-    {
-      "name": "viju History HD",
-      "url": "http://stream.mcquack.net/101/index.m3u8",
-      "source": "iptv-org",
-      "repository": "iptv-org/iptv",
-      "source_file": null,
-      "source_date": null,
-      "result": {
-        "state": "restricted_or_unavailable",
-        "stage": "playlist",
-        "reason": "Forbidden",
-        "http_status": 403
-      },
-      "quarantined": false,
-      "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.885687+00:00"
-    },
-    {
-      "name": "viju Nature HD",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org",
-      "repository": "iptv-org/iptv",
-      "source_file": null,
-      "source_date": null,
-      "result": {
-        "state": "advertisement_detected",
-        "stage": "content",
-        "http_status": 200,
-        "reason": "CINERAMA promotional slate detected in sampled frame",
-        "content_check": [
-          {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
-          },
-          {
-            "state": "advertisement_detected",
-            "reason": "CINERAMA marker recognized"
-          }
-        ]
-      },
-      "quarantined": true,
-      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
-      "checked_at": "2026-12-04T10:23:08.915412+00:00"
+      "checked_at": "2026-12-04T19:17:56.865691+00:00"
     },
     {
       "name": "viju Explore",
@@ -307,7 +307,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:08.944247+00:00"
+      "checked_at": "2026-12-04T19:17:56.900622+00:00"
     },
     {
       "name": "Живая Природа",
@@ -324,7 +324,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.065097+00:00"
+      "checked_at": "2026-12-04T19:17:57.050956+00:00"
     },
     {
       "name": "Живая Природа",
@@ -341,7 +341,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.065132+00:00"
+      "checked_at": "2026-12-04T19:17:57.050999+00:00"
     },
     {
       "name": "365 дней ТВ",
@@ -368,7 +368,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.094276+00:00"
+      "checked_at": "2026-12-04T19:17:57.085584+00:00"
     },
     {
       "name": "365 дней ТВ",
@@ -385,7 +385,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.094300+00:00"
+      "checked_at": "2026-12-04T19:17:57.085615+00:00"
     },
     {
       "name": "365 дней ТВ",
@@ -401,7 +401,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.094310+00:00"
+      "checked_at": "2026-12-04T19:17:57.085632+00:00"
     },
     {
       "name": "English Club TV",
@@ -418,7 +418,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.123253+00:00"
+      "checked_at": "2026-12-04T19:17:57.121311+00:00"
     },
     {
       "name": "Discovery Channel",
@@ -435,7 +435,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.226418+00:00"
+      "checked_at": "2026-12-04T19:17:57.250723+00:00"
     },
     {
       "name": "Discovery Channel",
@@ -462,7 +462,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.226439+00:00"
+      "checked_at": "2026-12-04T19:17:57.250750+00:00"
     },
     {
       "name": "National Geographic",
@@ -478,7 +478,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.250328+00:00"
+      "checked_at": "2026-12-04T19:17:57.278071+00:00"
     },
     {
       "name": "National Geographic",
@@ -495,7 +495,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.250343+00:00"
+      "checked_at": "2026-12-04T19:17:57.278089+00:00"
     },
     {
       "name": "National Geographic",
@@ -512,7 +512,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.250350+00:00"
+      "checked_at": "2026-12-04T19:17:57.278101+00:00"
     },
     {
       "name": "National Geographic",
@@ -522,24 +522,24 @@
       "source_file": "https://github.com/ngrch/iptv/blob/main/ru.m3u",
       "source_date": "2026-10-31",
       "result": {
-        "state": "content_unverified",
+        "state": "advertisement_detected",
         "stage": "content",
         "http_status": 200,
-        "reason": "could not verify content in two sampled frames",
+        "reason": "CINERAMA promotional slate detected in sampled frame",
         "content_check": [
           {
             "state": "unverified",
             "reason": "TimeoutExpired"
           },
           {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
           }
         ]
       },
       "quarantined": true,
-      "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.250357+00:00"
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:57.278113+00:00"
     },
     {
       "name": "Animal Planet",
@@ -556,7 +556,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.300933+00:00"
+      "checked_at": "2026-12-04T19:17:57.330191+00:00"
     },
     {
       "name": "Animal Planet",
@@ -573,7 +573,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.300971+00:00"
+      "checked_at": "2026-12-04T19:17:57.330221+00:00"
     },
     {
       "name": "Animal Planet",
@@ -583,14 +583,14 @@
       "source_file": "https://github.com/ngrch/iptv/blob/main/ru.m3u",
       "source_date": "2026-10-31",
       "result": {
-        "state": "content_unverified",
+        "state": "advertisement_detected",
         "stage": "content",
         "http_status": 200,
-        "reason": "could not verify content in two sampled frames",
+        "reason": "CINERAMA promotional slate detected in sampled frame",
         "content_check": [
           {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
           },
           {
             "state": "unverified",
@@ -599,8 +599,8 @@
         ]
       },
       "quarantined": true,
-      "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.300984+00:00"
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:57.330238+00:00"
     },
     {
       "name": "viju History",
@@ -617,7 +617,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.325513+00:00"
+      "checked_at": "2026-12-04T19:17:57.356487+00:00"
     },
     {
       "name": "viju History",
@@ -634,7 +634,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.325531+00:00"
+      "checked_at": "2026-12-04T19:17:57.356509+00:00"
     },
     {
       "name": "Investigation Discovery",
@@ -651,7 +651,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.349711+00:00"
+      "checked_at": "2026-12-04T19:17:57.381422+00:00"
     },
     {
       "name": "Наука",
@@ -668,7 +668,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.374965+00:00"
+      "checked_at": "2026-12-04T19:17:57.405907+00:00"
     },
     {
       "name": "Моя Планета",
@@ -685,7 +685,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.399256+00:00"
+      "checked_at": "2026-12-04T19:17:57.433311+00:00"
     },
     {
       "name": "Моя Планета",
@@ -701,7 +701,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.399276+00:00"
+      "checked_at": "2026-12-04T19:17:57.433345+00:00"
     },
     {
       "name": "Моя Планета",
@@ -728,7 +728,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.399286+00:00"
+      "checked_at": "2026-12-04T19:17:57.433358+00:00"
     },
     {
       "name": "История",
@@ -745,7 +745,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.423158+00:00"
+      "checked_at": "2026-12-04T19:17:57.459831+00:00"
     },
     {
       "name": "История",
@@ -761,7 +761,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.423176+00:00"
+      "checked_at": "2026-12-04T19:17:57.459855+00:00"
     },
     {
       "name": "История",
@@ -788,7 +788,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.423187+00:00"
+      "checked_at": "2026-12-04T19:17:57.459866+00:00"
     },
     {
       "name": "Живая природа HD",
@@ -805,7 +805,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.447016+00:00"
+      "checked_at": "2026-12-04T19:17:57.486001+00:00"
     },
     {
       "name": "В мире животных",
@@ -822,7 +822,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.471013+00:00"
+      "checked_at": "2026-12-04T19:17:57.513745+00:00"
     },
     {
       "name": "В мире животных",
@@ -831,6 +831,33 @@
       "repository": "ngrch/iptv",
       "source_file": "https://github.com/ngrch/iptv/blob/main/ru.m3u",
       "source_date": "2026-10-31",
+      "result": {
+        "state": "advertisement_detected",
+        "stage": "content",
+        "http_status": 200,
+        "reason": "CINERAMA promotional slate detected in sampled frame",
+        "content_check": [
+          {
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
+          },
+          {
+            "state": "unverified",
+            "reason": "TimeoutExpired"
+          }
+        ]
+      },
+      "quarantined": true,
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:57.513768+00:00"
+    },
+    {
+      "name": "viju Nature",
+      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
+      "source": "iptv-org",
+      "repository": "iptv-org/iptv",
+      "source_file": null,
+      "source_date": null,
       "result": {
         "state": "content_unverified",
         "stage": "content",
@@ -849,34 +876,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.471027+00:00"
-    },
-    {
-      "name": "viju Nature",
-      "url": "https://stream8.cinerama.uz/1228/tracks-v1a1/mono.m3u8",
-      "source": "iptv-org",
-      "repository": "iptv-org/iptv",
-      "source_file": null,
-      "source_date": null,
-      "result": {
-        "state": "advertisement_detected",
-        "stage": "content",
-        "http_status": 200,
-        "reason": "CINERAMA promotional slate detected in sampled frame",
-        "content_check": [
-          {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
-          },
-          {
-            "state": "advertisement_detected",
-            "reason": "CINERAMA marker recognized"
-          }
-        ]
-      },
-      "quarantined": true,
-      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
-      "checked_at": "2026-12-04T10:23:09.494403+00:00"
+      "checked_at": "2026-12-04T19:17:57.541933+00:00"
     },
     {
       "name": "viju Explore",
@@ -893,7 +893,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.517691+00:00"
+      "checked_at": "2026-12-04T19:17:57.570212+00:00"
     },
     {
       "name": "365 дней TV",
@@ -920,7 +920,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.540872+00:00"
+      "checked_at": "2026-12-04T19:17:57.599073+00:00"
     },
     {
       "name": "365 дней TV",
@@ -937,7 +937,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.540889+00:00"
+      "checked_at": "2026-12-04T19:17:57.599100+00:00"
     },
     {
       "name": "365 дней TV",
@@ -953,7 +953,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.540896+00:00"
+      "checked_at": "2026-12-04T19:17:57.599111+00:00"
     },
     {
       "name": "RTG TV HD",
@@ -970,7 +970,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.563724+00:00"
+      "checked_at": "2026-12-04T19:17:57.627213+00:00"
     },
     {
       "name": "RTG TV HD",
@@ -987,7 +987,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.563742+00:00"
+      "checked_at": "2026-12-04T19:17:57.627235+00:00"
     },
     {
       "name": "Travel+Adventure",
@@ -1003,7 +1003,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.586759+00:00"
+      "checked_at": "2026-12-04T19:17:57.655939+00:00"
     },
     {
       "name": "Travel+Adventure",
@@ -1019,7 +1019,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.586772+00:00"
+      "checked_at": "2026-12-04T19:17:57.655963+00:00"
     },
     {
       "name": "Просвещение",
@@ -1036,7 +1036,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.634469+00:00"
+      "checked_at": "2026-12-04T19:17:57.712478+00:00"
     },
     {
       "name": "Большая Азия",
@@ -1053,7 +1053,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.659063+00:00"
+      "checked_at": "2026-12-04T19:17:57.740731+00:00"
     },
     {
       "name": "Зоопарк",
@@ -1070,7 +1070,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.683308+00:00"
+      "checked_at": "2026-12-04T19:17:57.769285+00:00"
     },
     {
       "name": "Зоопарк",
@@ -1097,7 +1097,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.683325+00:00"
+      "checked_at": "2026-12-04T19:17:57.769305+00:00"
     },
     {
       "name": "Зоопарк",
@@ -1124,7 +1124,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:09.683332+00:00"
+      "checked_at": "2026-12-04T19:17:57.769323+00:00"
     },
     {
       "name": "BBC News",
@@ -1141,7 +1141,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.707823+00:00"
+      "checked_at": "2026-12-04T19:17:57.797060+00:00"
     },
     {
       "name": "CNN International",
@@ -1158,7 +1158,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.746073+00:00"
+      "checked_at": "2026-12-04T19:17:57.844588+00:00"
     },
     {
       "name": "Al Jazeera English",
@@ -1175,7 +1175,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.770562+00:00"
+      "checked_at": "2026-12-04T19:17:57.871327+00:00"
     },
     {
       "name": "France 24 English",
@@ -1192,7 +1192,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.794428+00:00"
+      "checked_at": "2026-12-04T19:17:57.897800+00:00"
     },
     {
       "name": "DW English",
@@ -1209,7 +1209,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.818040+00:00"
+      "checked_at": "2026-12-04T19:17:57.923615+00:00"
     },
     {
       "name": "Euronews English",
@@ -1226,7 +1226,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.841548+00:00"
+      "checked_at": "2026-12-04T19:17:57.949407+00:00"
     },
     {
       "name": "Bloomberg TV",
@@ -1243,7 +1243,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.865477+00:00"
+      "checked_at": "2026-12-04T19:17:57.975306+00:00"
     },
     {
       "name": "CBS News 24/7",
@@ -1260,7 +1260,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.889575+00:00"
+      "checked_at": "2026-12-04T19:17:58.004584+00:00"
     },
     {
       "name": "NBC News NOW",
@@ -1277,7 +1277,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.913672+00:00"
+      "checked_at": "2026-12-04T19:17:58.033916+00:00"
     },
     {
       "name": "ABC News Australia",
@@ -1294,7 +1294,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.937564+00:00"
+      "checked_at": "2026-12-04T19:17:58.061904+00:00"
     },
     {
       "name": "CGTN",
@@ -1311,7 +1311,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.960768+00:00"
+      "checked_at": "2026-12-04T19:17:58.090194+00:00"
     },
     {
       "name": "NHK World-Japan",
@@ -1328,7 +1328,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:09.983875+00:00"
+      "checked_at": "2026-12-04T19:17:58.118589+00:00"
     },
     {
       "name": "О!",
@@ -1345,7 +1345,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.008127+00:00"
+      "checked_at": "2026-12-04T19:17:58.146983+00:00"
     },
     {
       "name": "О!",
@@ -1362,7 +1362,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.008151+00:00"
+      "checked_at": "2026-12-04T19:17:58.147006+00:00"
     },
     {
       "name": "Мульт",
@@ -1372,24 +1372,24 @@
       "source_file": null,
       "source_date": null,
       "result": {
-        "state": "content_unverified",
+        "state": "advertisement_detected",
         "stage": "content",
         "http_status": 200,
-        "reason": "could not verify content in two sampled frames",
+        "reason": "CINERAMA promotional slate detected in sampled frame",
         "content_check": [
           {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
           },
           {
-            "state": "unverified",
-            "reason": "TimeoutExpired"
+            "state": "advertisement_detected",
+            "reason": "CINERAMA marker recognized"
           }
         ]
       },
       "quarantined": true,
-      "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:10.031667+00:00"
+      "quarantine_reason": "CINERAMA promotional slate detected in sampled frame",
+      "checked_at": "2026-12-04T19:17:58.174297+00:00"
     },
     {
       "name": "Мульт",
@@ -1405,7 +1405,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.031686+00:00"
+      "checked_at": "2026-12-04T19:17:58.174324+00:00"
     },
     {
       "name": "Мульт",
@@ -1421,7 +1421,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.031693+00:00"
+      "checked_at": "2026-12-04T19:17:58.174341+00:00"
     },
     {
       "name": "Мульт",
@@ -1438,7 +1438,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.031704+00:00"
+      "checked_at": "2026-12-04T19:17:58.174356+00:00"
     },
     {
       "name": "Мульт",
@@ -1454,7 +1454,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.031714+00:00"
+      "checked_at": "2026-12-04T19:17:58.174372+00:00"
     },
     {
       "name": "TiJi",
@@ -1481,7 +1481,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:10.055275+00:00"
+      "checked_at": "2026-12-04T19:17:58.201136+00:00"
     },
     {
       "name": "TiJi",
@@ -1497,7 +1497,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.055297+00:00"
+      "checked_at": "2026-12-04T19:17:58.201157+00:00"
     },
     {
       "name": "TiJi",
@@ -1514,7 +1514,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.055306+00:00"
+      "checked_at": "2026-12-04T19:17:58.201177+00:00"
     },
     {
       "name": "TiJi",
@@ -1531,7 +1531,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.055315+00:00"
+      "checked_at": "2026-12-04T19:17:58.201187+00:00"
     },
     {
       "name": "TiJi",
@@ -1548,7 +1548,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.055323+00:00"
+      "checked_at": "2026-12-04T19:17:58.201197+00:00"
     },
     {
       "name": "Nick Jr.",
@@ -1575,7 +1575,7 @@
       },
       "quarantined": true,
       "quarantine_reason": "could not verify content in two sampled frames",
-      "checked_at": "2026-12-04T10:23:10.079453+00:00"
+      "checked_at": "2026-12-04T19:17:58.227121+00:00"
     },
     {
       "name": "Nick Jr.",
@@ -1592,7 +1592,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.079473+00:00"
+      "checked_at": "2026-12-04T19:17:58.227145+00:00"
     },
     {
       "name": "Карусель",
@@ -1609,7 +1609,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.104675+00:00"
+      "checked_at": "2026-12-04T19:17:58.254470+00:00"
     },
     {
       "name": "PBS Kids",
@@ -1626,7 +1626,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.130324+00:00"
+      "checked_at": "2026-12-04T19:17:58.280466+00:00"
     },
     {
       "name": "CBeebies",
@@ -1643,7 +1643,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.155347+00:00"
+      "checked_at": "2026-12-04T19:17:58.305766+00:00"
     },
     {
       "name": "CBeebies",
@@ -1659,7 +1659,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.155375+00:00"
+      "checked_at": "2026-12-04T19:17:58.305785+00:00"
     },
     {
       "name": "CBeebies",
@@ -1676,7 +1676,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.155383+00:00"
+      "checked_at": "2026-12-04T19:17:58.305805+00:00"
     },
     {
       "name": "ABC Kids",
@@ -1693,7 +1693,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.179627+00:00"
+      "checked_at": "2026-12-04T19:17:58.332597+00:00"
     },
     {
       "name": "TVOKids",
@@ -1710,7 +1710,7 @@
       },
       "quarantined": false,
       "quarantine_reason": null,
-      "checked_at": "2026-12-04T10:23:10.203889+00:00"
+      "checked_at": "2026-12-04T19:17:58.359528+00:00"
     }
   ]
 }
