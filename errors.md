@@ -214,3 +214,7 @@
 - **National Geographic HD** (`NationalGeographic.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
 - **National Geographic** (`NationalGeographic.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
 - **TiJi** (`TiJi.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
+
+## Новые отказы 2026-12-22T22:11:37.424345+00:00 — GitHub Actions runner
+
+- **ABC Kids** (`ABCKids.au@Sydney`) — этап `candidate matching`: no exact eligible candidate.
