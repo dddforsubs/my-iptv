@@ -21,7 +21,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:42.197445+00:00"
+      "checked_at": "2026-12-31T22:10:48.852796+00:00"
     },
     {
       "name": "English Club TV",
@@ -43,7 +43,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:42.703413+00:00"
+      "checked_at": "2026-12-31T22:10:49.215073+00:00"
     },
     {
       "name": "Discovery Channel",
@@ -65,14 +65,14 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:42.827720+00:00"
+      "checked_at": "2026-12-31T22:10:49.302079+00:00"
     },
     {
       "name": "Наука",
       "tvg_id": "Nauka.ru@SD",
       "priority": "B",
       "url": "https://vod.tuva.ru/nauka2/index.m3u8",
-      "source": "iptv-org",
+      "source": "previous",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -87,14 +87,14 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:42.988335+00:00"
+      "checked_at": "2026-12-31T22:10:49.425102+00:00"
     },
     {
       "name": "Просвещение",
       "tvg_id": "Prosveshchenie.ru@SD",
       "priority": "B",
       "url": "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8",
-      "source": "iptv-org",
+      "source": "previous",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -109,7 +109,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.287781+00:00"
+      "checked_at": "2026-12-31T22:10:49.650025+00:00"
     },
     {
       "name": "Большая Азия",
@@ -131,7 +131,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.315718+00:00"
+      "checked_at": "2026-12-31T22:10:49.670607+00:00"
     },
     {
       "name": "BBC News",
@@ -153,7 +153,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.373427+00:00"
+      "checked_at": "2026-12-31T22:10:49.712571+00:00"
     },
     {
       "name": "CNN International",
@@ -175,7 +175,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.420800+00:00"
+      "checked_at": "2026-12-31T22:10:49.743944+00:00"
     },
     {
       "name": "Al Jazeera English",
@@ -197,7 +197,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.448298+00:00"
+      "checked_at": "2026-12-31T22:10:49.765220+00:00"
     },
     {
       "name": "France 24 English",
@@ -219,7 +219,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.475458+00:00"
+      "checked_at": "2026-12-31T22:10:49.786116+00:00"
     },
     {
       "name": "DW English",
@@ -241,7 +241,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.502631+00:00"
+      "checked_at": "2026-12-31T22:10:49.807188+00:00"
     },
     {
       "name": "Euronews English",
@@ -263,7 +263,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.530126+00:00"
+      "checked_at": "2026-12-31T22:10:49.828320+00:00"
     },
     {
       "name": "Bloomberg TV",
@@ -285,7 +285,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.557106+00:00"
+      "checked_at": "2026-12-31T22:10:49.849015+00:00"
     },
     {
       "name": "CBS News 24/7",
@@ -307,7 +307,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.583579+00:00"
+      "checked_at": "2026-12-31T22:10:49.869417+00:00"
     },
     {
       "name": "NBC News NOW",
@@ -329,7 +329,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.610199+00:00"
+      "checked_at": "2026-12-31T22:10:49.889895+00:00"
     },
     {
       "name": "ABC News Australia",
@@ -351,7 +351,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.637141+00:00"
+      "checked_at": "2026-12-31T22:10:49.910678+00:00"
     },
     {
       "name": "CGTN",
@@ -373,7 +373,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.664592+00:00"
+      "checked_at": "2026-12-31T22:10:49.931130+00:00"
     },
     {
       "name": "NHK World-Japan",
@@ -395,14 +395,14 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.691594+00:00"
+      "checked_at": "2026-12-31T22:10:49.951778+00:00"
     },
     {
       "name": "Карусель",
       "tvg_id": "Carousel.ru@SD",
       "priority": "C",
       "url": "https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8",
-      "source": "iptv-org",
+      "source": "previous",
       "repository": "iptv-org/iptv",
       "quality": "576p",
       "quality_state": "reported",
@@ -414,10 +414,10 @@
         "reason": "HLS playlist, 2 segment(s)"
       },
       "language_state": "language_verified",
-      "previous_url_replaced": true,
-      "replacement_reason": "previous URL failed technical check or eligibility policy",
+      "previous_url_replaced": false,
+      "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.821240+00:00"
+      "checked_at": "2026-12-31T22:10:50.055938+00:00"
     },
     {
       "name": "PBS Kids",
@@ -439,7 +439,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.846504+00:00"
+      "checked_at": "2026-12-31T22:10:50.076674+00:00"
     },
     {
       "name": "ABC Kids",
@@ -461,7 +461,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.898011+00:00"
+      "checked_at": "2026-12-31T22:10:50.117775+00:00"
     },
     {
       "name": "TVOKids",
@@ -483,7 +483,7 @@
       "previous_url_replaced": false,
       "replacement_reason": null,
       "candidates_checked": 1,
-      "checked_at": "2026-12-31T15:29:43.922834+00:00"
+      "checked_at": "2026-12-31T22:10:50.138397+00:00"
     }
   ],
   "missing": [
@@ -709,73 +709,73 @@
   "playlist_entry_count": 21,
   "ai_candidates_loaded": 12,
   "ai_candidates_checked": 12,
-  "automatic_replacements": 1,
+  "automatic_replacements": 0,
   "quarantined_urls": [
     {
       "name": "National Geographic HD",
       "url": "https://stream8.cinerama.uz/1041/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:42.232598+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:48.878168+00:00"
     },
     {
       "name": "Nat Geo Wild",
       "url": "https://stream8.cinerama.uz/1042/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:42.267857+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:48.903419+00:00"
     },
     {
       "name": "В мире животных HD",
       "url": "https://stream8.cinerama.uz/1404/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:42.302806+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:48.928607+00:00"
     },
     {
       "name": "National Geographic",
       "url": "https://stream8.cinerama.uz/1041/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:42.854405+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:49.322816+00:00"
     },
     {
       "name": "Animal Planet",
       "url": "https://stream8.cinerama.uz/1043/index.m3u8",
       "reason": "could not verify content in two sampled frames",
       "state": "content_unverified",
-      "checked_at": "2026-12-31T15:29:42.908462+00:00"
+      "checked_at": "2026-12-31T22:10:49.363515+00:00"
     },
     {
       "name": "Моя Планета",
       "url": "https://stream8.cinerama.uz/1247/index.m3u8",
-      "reason": "could not verify content in two sampled frames",
-      "state": "content_unverified",
-      "checked_at": "2026-12-31T15:29:43.015138+00:00"
+      "reason": "CINERAMA promotional slate detected in sampled frame",
+      "state": "advertisement_detected",
+      "checked_at": "2026-12-31T22:10:49.445905+00:00"
     },
     {
       "name": "История",
       "url": "https://stream8.cinerama.uz/1266/index.m3u8",
       "reason": "could not verify content in two sampled frames",
       "state": "content_unverified",
-      "checked_at": "2026-12-31T15:29:43.041431+00:00"
+      "checked_at": "2026-12-31T22:10:49.466626+00:00"
     },
     {
       "name": "В мире животных",
       "url": "https://stream8.cinerama.uz/1404/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:43.094926+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:49.507282+00:00"
     },
     {
       "name": "Зоопарк",
       "url": "https://stream8.cinerama.uz/1417/index.m3u8",
-      "reason": "CINERAMA promotional slate detected in sampled frame",
-      "state": "advertisement_detected",
-      "checked_at": "2026-12-31T15:29:43.345466+00:00"
+      "reason": "could not verify content in two sampled frames",
+      "state": "content_unverified",
+      "checked_at": "2026-12-31T22:10:49.691776+00:00"
     }
   ],
-  "updated_at": "2026-12-31T15:29:43.926856+00:00",
+  "updated_at": "2026-12-31T22:10:50.142212+00:00",
   "state": "partial",
   "candidate_sheet": {
     "available": true,
@@ -784,7 +784,7 @@
   },
   "access_check": {
     "environment": "GitHub Actions runner",
-    "checked_at": "2026-12-31T15:29:43.926868+00:00",
+    "checked_at": "2026-12-31T22:10:50.142229+00:00",
     "failed_count": 36
   },
   "access_failures": [
