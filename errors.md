@@ -218,3 +218,7 @@
 ## Новые отказы 2026-12-22T22:11:37.424345+00:00 — GitHub Actions runner
 
 - **ABC Kids** (`ABCKids.au@Sydney`) — этап `candidate matching`: no exact eligible candidate.
+
+## Новые отказы 2026-12-31T06:52:35.999439+00:00 — GitHub Actions runner
+
+- **Наука** (`Nauka.ru@SD`) — этап `candidate matching`: no exact eligible candidate.
